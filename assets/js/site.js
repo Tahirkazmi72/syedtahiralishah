@@ -461,7 +461,7 @@ function openCertificateModal(item) {
   modal.setAttribute("aria-hidden", "false");
   if (item.verifyUrl) {
     verifyLink.href = item.verifyUrl;
-    setIconText(verifyLink, "fas fa-check-circle", item.verifyLabel || uiText("verifyOnline", "Verify Online"));
+    setIconText(verifyLink, item.verifyIcon || "fas fa-check-circle", item.verifyLabel || uiText("verifyOnline", "Verify Online"));
     verifyLink.style.display = "inline-flex";
   } else {
     verifyLink.removeAttribute("href");
@@ -614,7 +614,7 @@ function renderCertificates() {
       actions.appendChild(createButtonLink({
         label: item.verifyLabel || "Verify Online",
         href: item.verifyUrl,
-        icon: "fas fa-check-circle"
+        icon: item.verifyIcon || "fas fa-check-circle"
       }, "btn-accent"));
     }
 
@@ -1005,6 +1005,15 @@ function createPublicationItem(item) {
     appendIcon(link, "fas fa-external-link-alt");
     link.append(document.createTextNode(publicationLinkLabel(item)));
     actions.appendChild(link);
+  }
+
+  if (item.newsUrl) {
+    const label = uiText("uaNews", "University of Aveiro news");
+    const news = createLink({ href: item.newsUrl, label }, "pub-action pub-link");
+    news.textContent = "";
+    appendIcon(news, "fas fa-newspaper");
+    news.append(document.createTextNode(label));
+    actions.appendChild(news);
   }
 
   const copyButton = createPubActionButton(uiText("copyBibtex", "Copy BibTeX"), "fas fa-copy");

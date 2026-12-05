@@ -235,7 +235,7 @@
   },
   "publications": {
     "title": "Publications",
-    "lastUpdated": "Updated: December 3, 2026",
+    "lastUpdated": "Updated: December 5, 2026",
     "categories": [
       { "id": "all", "label": "All" },
       { "id": "journal", "label": "Journals & Articles" },
@@ -252,18 +252,8 @@
         "authors": "Seemen Umar Khan Yousufzai, Zunaira Faraz, Muhammad Junaid Abbas, Syed Tahir Ali Shah.",
         "url": "https://doi.org/10.70670/sra.v4i1.1865",
         "linkLabel": "Read Article",
-        "doi": "10.70670/sra.v4i1.1865"
-      },
-      {
-        "category": "journal",
-        "year": 2026,
-        "status": "Published (2026)",
-        "statusType": "published",
-        "title": "Machine Learning In Animal Disease Diagnosis: Developing Predictive Models For Disease Diagnosis Using Machine Learning Algorithms And Sensor Data",
-        "venue": "Research Consortium Archive, Vol. 4 No. 1 (2026)",
-        "authors": "S. Bibi, B. Khan, F. Sehar, N. Akhtar, F. Nawaz, Syed Tahir Ali Shah.",
-        "url": "https://rcresearcharchive.com/index.php/Journal/article/view/592",
-        "linkLabel": "Read Article"
+        "doi": "10.70670/sra.v4i1.1865",
+        "source": "cienciavitae, orcid"
       },
       {
         "category": "journal",
@@ -314,6 +304,43 @@
         "doi": "10.3390/s26196334",
         "linkLabel": "Read Article",
         "source": "cienciavitae, orcid"
+      },
+      {
+        "category": "journal",
+        "year": 2026,
+        "status": "Published (2026)",
+        "statusType": "published",
+        "title": "W'-Twin: Separating Cycling Power Prediction from Recovery Identification",
+        "venue": "Sensors 26 23 (2026): 7607",
+        "authors": "Shah, Syed Tahir Ali, Santos, J. P., Fernandes, J. M., Pereira, Ant\u00f3nio B., Constantinescu, Gabriel",
+        "url": "https://doi.org/10.3390/s26237607",
+        "doi": "10.3390/s26237607",
+        "linkLabel": "Read Article",
+        "source": "cienciavitae, orcid"
+      },
+      {
+        "category": "journal",
+        "year": 2026,
+        "status": "Published (2026)",
+        "statusType": "published",
+        "title": "Machine Learning In Animal Disease Diagnosis: Developing Predictive Models For Disease Diagnosis Using Machine Learning Algorithms And Sensor Data, Such As Electrochemical Immunosensors For Detecting Opisthorchis Viverrini Infection",
+        "venue": "Research Consortium Archive 4 1 (2026): 698-713",
+        "authors": "Syed Tahir Ali Shah",
+        "url": "https://doi.org/10.5281/zenodo.18635082",
+        "doi": "10.5281/zenodo.18635082",
+        "linkLabel": "Read Article",
+        "source": "cienciavitae, orcid"
+      },
+      {
+        "category": "journal",
+        "year": 2026,
+        "status": "In press (2026)",
+        "statusType": "accepted",
+        "title": "Rider-Aware Smart E-Bikes Using Wearable Physiological Sensing and Embedded AI for Adaptive Micro-Mobility",
+        "venue": "Maldives National Journal of Research (2026)",
+        "authors": "Syed Tahir Ali Shah, Santos,J.P., Fernandes, Jos\u00e9, Pereira, A. B., Gabriel Constantinescu",
+        "url": null,
+        "source": "cienciavitae"
       },
       {
         "category": "journal",
@@ -382,7 +409,15 @@
         "url": "https://doi.org/10.5281/zenodo.17527187",
         "doi": "10.5281/zenodo.17527187",
         "linkLabel": "Read Article",
-        "source": "cienciavitae"
+        "source": "cienciavitae, orcid"
+      },
+      {
+        "category": "journal",
+        "year": 2025,
+        "title": "MariaBike: Real-Time E-Bike Dashboard with BLE and MQTT Integration",
+        "venue": "Software",
+        "authors": "Syed Tahir Ali Shah",
+        "source": "orcid"
       },
       {
         "category": "journal",
@@ -457,7 +492,9 @@
         "title": "Wearable Sensing for Electric Micromobility Safety (From Cycling Evidence to E-Scooter Rider Monitoring)",
         "venue": "TEchMA 2026 \u2013 Engineering Sustainable Futures: Materials, Systems and Technologies for Society",
         "authors": "Gabriel Constantinescu, Syed Tahir Ali Shah",
-        "source": "orcid"
+        "source": "orcid",
+        "status": "Published (2026)",
+        "statusType": "published"
       },
       {
         "category": "conference",
@@ -465,7 +502,9 @@
         "title": "Rider-Aware Smart E-Bikes Using Wearable Physiological Sensing and Embedded AI for Adaptive Micro-Mobility",
         "venue": "Theveli International Conference 2026: Transformative Innovation in the 21st Century: Science, Technology, and Society",
         "authors": "Syed Tahir Ali Shah, Santos,J.P, Fernandes, Jos\u00e9, Pereira, A. B, Gabriel Constantinescu",
-        "source": "orcid"
+        "source": "orcid",
+        "status": "Published (2026)",
+        "statusType": "published"
       },
       {
         "category": "conference",
@@ -476,7 +515,9 @@
         "doi": "10.1109/imsa70415.2026.11700273",
         "url": "https://doi.org/10.1109/imsa70415.2026.11700273",
         "linkLabel": "Read Article",
-        "source": "orcid"
+        "source": "orcid",
+        "status": "Published (2026)",
+        "statusType": "published"
       },
       {
         "category": "conference",
@@ -484,7 +525,9 @@
         "title": "Development of a new, lightweight, attractive, and efficient bike",
         "venue": "2nd International Conference on Management, Engineering, Sciences & Humanities 2026 (MESH \u2013 2026)",
         "authors": "Pereira, A. B, Syed Tahir Ali Shah",
-        "source": "orcid"
+        "source": "orcid",
+        "status": "Published (2026)",
+        "statusType": "published"
       },
       {
         "category": "conference",
@@ -495,7 +538,82 @@
         "doi": "10.1109/eeite69609.2026.11679620",
         "url": "https://doi.org/10.1109/eeite69609.2026.11679620",
         "linkLabel": "Read Article",
-        "source": "orcid"
+        "source": "orcid",
+        "status": "Published (2026)",
+        "statusType": "published"
+      },
+      {
+        "category": "conference",
+        "year": 2026,
+        "title": "Blockchain-Enabled Eco-Fee Framework for Sustainable Tourism: Enhancing Environmental Restoration and Organizational Transparency",
+        "venue": "APEEN2026: 9th Annual APEEN Conference",
+        "authors": "Sumera Javaid, Syed Tahir Ali Shah, Robaina, Margarita, Autor correspondente: Sumera Javaid",
+        "source": "orcid",
+        "status": "Published (2026)",
+        "statusType": "published"
+      },
+      {
+        "category": "conference",
+        "year": 2026,
+        "title": "Timing Integrity in Wearable\u2013Vehicle Sensor Fusion for Smart Urban Mobility: A Measurement Protocol",
+        "venue": "ICECE 2026 - 9th International Conference on Electronics and Communication Engineering",
+        "authors": "Syed Tahir Ali Shah, Santos,J.P, Fernandes, Jos\u00e9, Pereira, A. B, Gabriel Constantinescu",
+        "source": "orcid",
+        "status": "Accepted (2026)",
+        "statusType": "accepted"
+      },
+      {
+        "category": "conference",
+        "year": 2026,
+        "title": "Cross-Session Heart Rate Calibration Towards a Cyclist Digital Twin: An Open-Data Benchmark",
+        "venue": "ICACS 2026 - 10th International Conference on Algorithms, Computing and Systems",
+        "authors": "Syed Tahir Ali Shah, Santos,J.P, Fernandes, Jos\u00e9, Pereira, A. B",
+        "source": "orcid",
+        "status": "Accepted (2026)",
+        "statusType": "accepted"
+      },
+      {
+        "category": "conference",
+        "year": 2026,
+        "title": "TrustGuard-Mobility: Tamper-Aware and Uncertainty-Gated Edge AI for Physiology-Aware Smart E-Bikes",
+        "venue": "ISASF 2026 - IEEE International Conference on Intelligent Sensing and Autonomous Systems for Sustainable Future",
+        "authors": "Syed Tahir Ali Shah, Santos,J.P, Pereira, A. B, Fernandes, Jos\u00e9, Gabriel Constantinescu",
+        "source": "orcid",
+        "status": "Accepted (2026)",
+        "statusType": "accepted"
+      },
+      {
+        "category": "conference",
+        "year": 2026,
+        "title": "DomainGuard-Tiny: A Motion-Aware Cross-Dataset Evaluation Framework and ESP32-Based Prototype for Reliable Smart E-Bike Rider Monitoring",
+        "venue": "ICECER 2026 - International Conference on Electrical and Computer Engineering Researches",
+        "authors": "Syed Tahir Ali Shah, Santos,J.P, Fernandes, Jos\u00e9, Pereira, A. B, Gabriel Constantinescu",
+        "source": "orcid",
+        "status": "In press (2026)",
+        "statusType": "accepted"
+      },
+      {
+        "category": "conference",
+        "year": 2026,
+        "title": "A Human Digital Twin Framework for Lifecycle Learning in Rider-Aware E-Bikes",
+        "venue": "IEEE ITSC 2026 (29th IEEE International Conference on Intelligent Transportation Systems) - Industry Track",
+        "authors": "Syed Tahir Ali Shah, Pereira, A. B, Santos,J.P, Fernandes, Jos\u00e9, Gabriel Constantinescu",
+        "source": "orcid",
+        "status": "In press (2026)",
+        "statusType": "accepted"
+      },
+      {
+        "category": "conference",
+        "year": 2026,
+        "title": "Privacy-Preserving Edge-IoT Architecture for Physiology-Aware Smart Homes: Design and Implementation",
+        "venue": "EEITE 2026 (7th International Conference in Electronic Engineering & Information Technology)",
+        "authors": "Shah, S.Tahir.Ali, Fernandes, J. M, Santos, J. P, Constantinescu, G, Bastos, A. M",
+        "doi": "10.1109/eeite69609.2026.11679604",
+        "url": "https://doi.org/10.1109/eeite69609.2026.11679604",
+        "linkLabel": "Read Article",
+        "source": "orcid",
+        "status": "Published (2026)",
+        "statusType": "published"
       },
       {
         "category": "conference",
@@ -533,7 +651,9 @@
         "title": "FROM NET-NEUTRAL TO NET-POSITIVE: A BLOCKCHAIN-ENABLED REGENERATIVE FRAMEWORK (BERF) FOR THE TOURISM-ENERGY NEXUS",
         "venue": "APEEN2026: 9th Annual APEEN Conference",
         "authors": "Sumera Javaid, Syed Tahir Ali Shah, Robaina, Margarita",
-        "source": "orcid"
+        "source": "orcid",
+        "status": "Published (2025)",
+        "statusType": "published"
       },
       {
         "category": "conference",

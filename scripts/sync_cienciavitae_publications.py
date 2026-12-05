@@ -195,7 +195,42 @@ def canonical_title(title: str) -> str:
     return title
 
 
+# Status for works ORCID lists without one (accepted / in-press conference papers
+# and the in-press MNJR journal article). Keyed by normalized title prefix and
+# category; update these when a paper is published.
+STATUS_OVERRIDES = {
+    ("timingintegrityinwearable", "conference"): ("Accepted", "accepted"),
+    ("crosssessionheartratecalibration", "conference"): ("Accepted", "accepted"),
+    ("trustguardmobility", "conference"): ("Accepted", "accepted"),
+    ("domainguardtiny", "conference"): ("In press", "accepted"),
+    ("ahumandigitaltwinframeworkforlifecycle", "conference"): ("In press", "accepted"),
+    ("riderawaresmartebikes", "journal"): ("In press", "accepted"),
+}
+
+
+def apply_status(publication: dict) -> dict:
+    key = normalize_key(publication.get("title", ""))
+    category = publication.get("category", "")
+    year = publication.get("year")
+    for (prefix, cat), (label, status_type) in STATUS_OVERRIDES.items():
+        if key.startswith(prefix) and category == cat:
+            updated = publication.copy()
+            updated["status"] = f"{label} ({year})" if year else label
+            updated["statusType"] = status_type
+            return updated
+    if not publication.get("status") and category == "conference":
+        updated = publication.copy()
+        updated["status"] = f"Published ({year})" if year else "Published"
+        updated["statusType"] = "published"
+        return updated
+    return publication
+
+
 def apply_publication_overrides(publication: dict) -> dict:
+    return apply_status(_apply_title_overrides(publication))
+
+
+def _apply_title_overrides(publication: dict) -> dict:
     title = canonical_title(publication.get("title", ""))
 
     if title == STRESS_ANALYTICS_TITLE:
@@ -304,6 +339,8 @@ def status_from_text(value: str, year: int) -> tuple[str, str]:
         return f"{prefix} ({year})" if year else prefix, "submitted"
     if "aceite" in lowered:
         return f"Accepted ({year})" if year else "Accepted", "accepted"
+    if "prelo" in lowered:
+        return f"In press ({year})" if year else "In press", "accepted"
     return f"Published ({year})" if year else "Published", "published"
 
 

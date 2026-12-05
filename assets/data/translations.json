@@ -181,14 +181,15 @@
         "description": "Investigador de doutoramento em Engenharia Mecânica, IoT embebido, computação afetiva, monitorização fisiológica e mobilidade inteligente."
       },
       "navigation": [
-        { "label": "Bio" },
-        { "label": "Educação" },
-        { "label": "Certificados" },
-        { "label": "Investigação" },
-        { "label": "Publicações" },
-        { "label": "Projetos" },
-        { "label": "Software" },
-        { "label": "Contacto" }
+        { "label": "Bio", "for": "#bio" },
+        { "label": "Educação", "for": "#education" },
+        { "label": "Certificados", "for": "#certificates" },
+        { "label": "Galeria", "for": "#gallery" },
+        { "label": "Investigação", "for": "#research" },
+        { "label": "Publicações", "for": "#publications" },
+        { "label": "Projetos", "for": "#projects" },
+        { "label": "Software", "for": "#software" },
+        { "label": "Contacto", "for": "#contact" }
       ],
       "hero": {
         "subtitle": "Investigador de Doutoramento",
@@ -222,8 +223,11 @@
         "subtitle": "Certificados académicos e profissionais são apresentados aqui.",
         "emptyMessage": "Ainda não foram adicionados ficheiros de certificados.",
         "items": [
-          { "title": "Certificado de Melhor Artigo", "description": "Para o artigo CT0805: Physio-Digital Twin for Human-Centered IoT Mobility: A Proof-of-Concept Implementation on the MariaBike Platform.", "buttonLabel": "Ver certificado" },
-          { "title": "Certificado de participação em Mentoria Científica I", "description": "Certificado de participação como mentor científico no Programa Mentoria Científica I, CHAI I, com carga total de 13 horas.", "buttonLabel": "Ver certificado", "verifyLabel": "Verificar online" }
+          { "title": "Certificado de Melhor Artigo", "description": "Para o artigo CT0805: Physio-Digital Twin for Human-Centered IoT Mobility: A Proof-of-Concept Implementation on the MariaBike Platform.", "buttonLabel": "Ver certificado", "for": "best-paper-jps-2026" },
+          { "title": "Certificado de participação em Mentoria Científica I", "description": "Certificado de participação como mentor científico no Programa Mentoria Científica I, CHAI I, com carga total de 13 horas.", "buttonLabel": "Ver certificado", "verifyLabel": "Verificar online", "for": "Scientific Mentorship I Participation Certificate" },
+          { "title": "Certificado de Língua Portuguesa (A2)", "description": "Certificado de Português Língua de Acolhimento, nível A2, concluído a 26 de março de 2026, com 150 horas de formação.", "buttonLabel": "Ver certificado", "for": "portuguese-language-a2-2026" },
+          { "title": "Certificado de participação na IMSA 2026", "description": "Certificado de participação pela apresentação de \"A Proof-of-Concept Physio-Digital Twin for Stress-Aware Shared Micro-Mobility: Public-Data Training, Federated Simulation, and ESP32 Edge Deployment\" em Gizé, Egito.", "buttonLabel": "Ver certificado", "for": "imsa-2026-participation" },
+          { "title": "EAIA 2026 – Escola Avançada de Inteligência Artificial", "description": "Certificado de participação na EAIA 2026 – Advanced School on Artificial Intelligence, realizada na Universidade de Aveiro.", "buttonLabel": "Ver certificado", "for": "eaia-2026-participation" }
         ]
       },
       "research": {
@@ -246,7 +250,6 @@
       },
       "publications": {
         "title": "Publicações",
-        "lastUpdated": "Atualizado: 17 de junho de 2026",
         "categories": [
           { "label": "Todas" },
           { "label": "Revistas e artigos" },
@@ -266,11 +269,13 @@
       "service": {
         "title": "Serviço e mentoria",
         "items": [
-          { "title": "Mentoria científica (CHAI I)", "description": "Mentoria ao estudante João Bispo (Ciências Sociais, Humanidades, Artes e Investigação I)." },
-          { "title": "Orientador de tese", "description": "Tema: sistema de agricultura inteligente baseado em IoT com monitorização em tempo real da humidade do solo e meteorologia." },
-          { "title": "Coorientador de tese", "description": "Tema: reconhecimento de emoções em tempo real a partir de expressões faciais usando deep learning." },
-          { "title": "Apresentação de poster: AM2R", "description": "Apresentou \"Smart E-Bike Systems: Integrating Rider-Specific Information to Enhance the Riding Experience\"." },
-          { "title": "Apresentação em conferência", "description": "Apresentação sobre integração de sinais fisiológicos de wearables em soluções de mobilidade embebidas (MariaBike)." }
+          { "title": "Membro do Comité Técnico e Revisor", "description": "Comité técnico e revisão científica para a ICMEE 2026.", "linkLabel": "Site da conferência", "for": "Technical Committee Member and Reviewer" },
+          { "title": "Revisor", "description": "Revisão científica para o IWACCE 2026.", "for": "Reviewer" },
+          { "title": "Mentoria científica (CHAI I)", "description": "Mentoria ao estudante João Bispo (Ciências Sociais, Humanidades, Artes e Investigação I).", "for": "Scientific Mentorship (CHAI I)" },
+          { "title": "Orientador de tese", "description": "Tema: sistema de agricultura inteligente baseado em IoT com monitorização em tempo real da humidade do solo e meteorologia.", "for": "Thesis Supervisor" },
+          { "title": "Coorientador de tese", "description": "Tema: reconhecimento de emoções em tempo real a partir de expressões faciais usando deep learning.", "for": "Thesis Co-supervisor" },
+          { "title": "Apresentação de poster: AM2R", "description": "Apresentou \"Smart E-Bike Systems: Integrating Rider-Specific Information to Enhance the Riding Experience\".", "for": "Poster Presentation: AM2R" },
+          { "title": "Apresentação em conferência", "description": "Apresentação sobre integração de sinais fisiológicos de wearables em soluções de mobilidade embebidas (MariaBike).", "for": "Conference Presentation" }
         ]
       },
       "contact": {
@@ -282,10 +287,13 @@
           { "title": "Morada", "lines": ["Centre for Mechanical Technology and Automation (TEMA)", "Dept. of Mechanical Engineering", "University of Aveiro, 3810-193", "Aveiro, Portugal"] }
         ],
         "profileLinks": [
-          { "label": "Google Scholar" },
-          { "label": "ORCID" },
-          { "label": "Website pessoal" },
-          { "label": "Perfil TEMA" }
+          { "label": "Google Scholar", "for": "https://scholar.google.com/citations?user=zcKnGpAAAAAJ" },
+          { "label": "ORCID", "for": "https://orcid.org/0000-0003-0001-1810" },
+          { "label": "Website pessoal", "for": "https://tahirkazmi72.github.io/syedtahiralishah" },
+          { "label": "Perfil TEMA", "for": "https://www.temaua.pt/pt/pessoas/membros/syed-tahir-ali-shah/" },
+          { "label": "Perfil IEETA", "for": "https://www.ieeta.pt/pessoas/syed-tahir-ali-shah/" },
+          { "label": "LinkedIn", "for": "https://pt.linkedin.com/in/syed-tahir-ali-shah-a1582897" },
+          { "label": "ResearchGate", "for": "https://www.researchgate.net/profile/Syed-Tahir-Ali-Shah" }
         ]
       }
     },
@@ -295,14 +303,15 @@
         "description": "Investigador de doctorado en Ingeniería Mecánica, IoT embebido, computación afectiva, monitorización fisiológica y movilidad inteligente."
       },
       "navigation": [
-        { "label": "Bio" },
-        { "label": "Educación" },
-        { "label": "Certificados" },
-        { "label": "Investigación" },
-        { "label": "Publicaciones" },
-        { "label": "Proyectos" },
-        { "label": "Software" },
-        { "label": "Contacto" }
+        { "label": "Bio", "for": "#bio" },
+        { "label": "Educación", "for": "#education" },
+        { "label": "Certificados", "for": "#certificates" },
+        { "label": "Galería", "for": "#gallery" },
+        { "label": "Investigación", "for": "#research" },
+        { "label": "Publicaciones", "for": "#publications" },
+        { "label": "Proyectos", "for": "#projects" },
+        { "label": "Software", "for": "#software" },
+        { "label": "Contacto", "for": "#contact" }
       ],
       "hero": {
         "subtitle": "Investigador de Doctorado",
@@ -336,8 +345,11 @@
         "subtitle": "Aquí se muestran certificados académicos y profesionales.",
         "emptyMessage": "Aún no se han añadido archivos de certificados.",
         "items": [
-          { "title": "Certificado de mejor artículo", "description": "Para el artículo CT0805: Physio-Digital Twin for Human-Centered IoT Mobility: A Proof-of-Concept Implementation on the MariaBike Platform.", "buttonLabel": "Ver certificado" },
-          { "title": "Certificado de participación en Mentoría Científica I", "description": "Certificado de participación como mentor científico en el Programa de Mentoría Científica I, CHAI I, con una carga total de 13 horas.", "buttonLabel": "Ver certificado", "verifyLabel": "Verificar en línea" }
+          { "title": "Certificado de mejor artículo", "description": "Para el artículo CT0805: Physio-Digital Twin for Human-Centered IoT Mobility: A Proof-of-Concept Implementation on the MariaBike Platform.", "buttonLabel": "Ver certificado", "for": "best-paper-jps-2026" },
+          { "title": "Certificado de participación en Mentoría Científica I", "description": "Certificado de participación como mentor científico en el Programa de Mentoría Científica I, CHAI I, con una carga total de 13 horas.", "buttonLabel": "Ver certificado", "verifyLabel": "Verificar en línea", "for": "Scientific Mentorship I Participation Certificate" },
+          { "title": "Certificado de Lengua Portuguesa (A2)", "description": "Certificado de portugués como lengua de acogida, nivel A2, completado el 26 de marzo de 2026, con 150 horas de formación.", "buttonLabel": "Ver certificado", "for": "portuguese-language-a2-2026" },
+          { "title": "Certificado de participación en IMSA 2026", "description": "Certificado de participación por la presentación de \"A Proof-of-Concept Physio-Digital Twin for Stress-Aware Shared Micro-Mobility: Public-Data Training, Federated Simulation, and ESP32 Edge Deployment\" en Guiza, Egipto.", "buttonLabel": "Ver certificado", "for": "imsa-2026-participation" },
+          { "title": "EAIA 2026 – Escuela Avanzada de Inteligencia Artificial", "description": "Certificado de participación en EAIA 2026 – Advanced School on Artificial Intelligence, celebrada en la Universidad de Aveiro.", "buttonLabel": "Ver certificado", "for": "eaia-2026-participation" }
         ]
       },
       "research": {
@@ -360,7 +372,6 @@
       },
       "publications": {
         "title": "Publicaciones",
-        "lastUpdated": "Actualizado: 17 de junio de 2026",
         "categories": [
           { "label": "Todas" },
           { "label": "Revistas y artículos" },
@@ -380,11 +391,13 @@
       "service": {
         "title": "Servicio y mentoría",
         "items": [
-          { "title": "Mentoría científica (CHAI I)", "description": "Mentoría del estudiante João Bispo (Ciencias Sociales, Humanidades, Artes e Investigación I)." },
-          { "title": "Director de tesis", "description": "Tema: sistema de agricultura inteligente basado en IoT con monitorización en tiempo real de humedad del suelo y clima." },
-          { "title": "Codirector de tesis", "description": "Tema: reconocimiento de emociones en tiempo real a partir de expresiones faciales usando aprendizaje profundo." },
-          { "title": "Presentación de póster: AM2R", "description": "Presentó \"Smart E-Bike Systems: Integrating Rider-Specific Information to Enhance the Riding Experience\"." },
-          { "title": "Presentación en conferencia", "description": "Presentación sobre integración de señales fisiológicas de wearables en soluciones de movilidad embebidas (MariaBike)." }
+          { "title": "Miembro del Comité Técnico y Revisor", "description": "Comité técnico y revisión por pares para ICMEE 2026.", "linkLabel": "Sitio de la conferencia", "for": "Technical Committee Member and Reviewer" },
+          { "title": "Revisor", "description": "Revisión por pares para IWACCE 2026.", "for": "Reviewer" },
+          { "title": "Mentoría científica (CHAI I)", "description": "Mentoría del estudiante João Bispo (Ciencias Sociales, Humanidades, Artes e Investigación I).", "for": "Scientific Mentorship (CHAI I)" },
+          { "title": "Director de tesis", "description": "Tema: sistema de agricultura inteligente basado en IoT con monitorización en tiempo real de humedad del suelo y clima.", "for": "Thesis Supervisor" },
+          { "title": "Codirector de tesis", "description": "Tema: reconocimiento de emociones en tiempo real a partir de expresiones faciales usando aprendizaje profundo.", "for": "Thesis Co-supervisor" },
+          { "title": "Presentación de póster: AM2R", "description": "Presentó \"Smart E-Bike Systems: Integrating Rider-Specific Information to Enhance the Riding Experience\".", "for": "Poster Presentation: AM2R" },
+          { "title": "Presentación en conferencia", "description": "Presentación sobre integración de señales fisiológicas de wearables en soluciones de movilidad embebidas (MariaBike).", "for": "Conference Presentation" }
         ]
       },
       "contact": {
@@ -396,10 +409,13 @@
           { "title": "Dirección", "lines": ["Centre for Mechanical Technology and Automation (TEMA)", "Dept. of Mechanical Engineering", "University of Aveiro, 3810-193", "Aveiro, Portugal"] }
         ],
         "profileLinks": [
-          { "label": "Google Scholar" },
-          { "label": "ORCID" },
-          { "label": "Sitio web personal" },
-          { "label": "Perfil TEMA" }
+          { "label": "Google Scholar", "for": "https://scholar.google.com/citations?user=zcKnGpAAAAAJ" },
+          { "label": "ORCID", "for": "https://orcid.org/0000-0003-0001-1810" },
+          { "label": "Sitio web personal", "for": "https://tahirkazmi72.github.io/syedtahiralishah" },
+          { "label": "Perfil TEMA", "for": "https://www.temaua.pt/pt/pessoas/membros/syed-tahir-ali-shah/" },
+          { "label": "Perfil IEETA", "for": "https://www.ieeta.pt/pessoas/syed-tahir-ali-shah/" },
+          { "label": "LinkedIn", "for": "https://pt.linkedin.com/in/syed-tahir-ali-shah-a1582897" },
+          { "label": "ResearchGate", "for": "https://www.researchgate.net/profile/Syed-Tahir-Ali-Shah" }
         ]
       }
     },
@@ -409,14 +425,15 @@
         "description": "Doctorant chercheur en génie mécanique, IoT embarqué, informatique affective, suivi physiologique et mobilité intelligente."
       },
       "navigation": [
-        { "label": "Bio" },
-        { "label": "Formation" },
-        { "label": "Certificats" },
-        { "label": "Recherche" },
-        { "label": "Publications" },
-        { "label": "Projets" },
-        { "label": "Logiciels" },
-        { "label": "Contact" }
+        { "label": "Bio", "for": "#bio" },
+        { "label": "Formation", "for": "#education" },
+        { "label": "Certificats", "for": "#certificates" },
+        { "label": "Galerie", "for": "#gallery" },
+        { "label": "Recherche", "for": "#research" },
+        { "label": "Publications", "for": "#publications" },
+        { "label": "Projets", "for": "#projects" },
+        { "label": "Logiciels", "for": "#software" },
+        { "label": "Contact", "for": "#contact" }
       ],
       "hero": {
         "subtitle": "Doctorant chercheur",
@@ -450,8 +467,11 @@
         "subtitle": "Les certificats académiques et professionnels sont affichés ici.",
         "emptyMessage": "Aucun fichier de certificat n'a encore été ajouté.",
         "items": [
-          { "title": "Certificat du meilleur article", "description": "Pour l'article CT0805: Physio-Digital Twin for Human-Centered IoT Mobility: A Proof-of-Concept Implementation on the MariaBike Platform.", "buttonLabel": "Voir le certificat" },
-          { "title": "Certificat de participation au mentorat scientifique I", "description": "Certificat de participation en tant que mentor scientifique au programme Mentorat scientifique I, CHAI I, avec une charge totale de 13 heures.", "buttonLabel": "Voir le certificat", "verifyLabel": "Vérifier en ligne" }
+          { "title": "Certificat du meilleur article", "description": "Pour l'article CT0805: Physio-Digital Twin for Human-Centered IoT Mobility: A Proof-of-Concept Implementation on the MariaBike Platform.", "buttonLabel": "Voir le certificat", "for": "best-paper-jps-2026" },
+          { "title": "Certificat de participation au mentorat scientifique I", "description": "Certificat de participation en tant que mentor scientifique au programme Mentorat scientifique I, CHAI I, avec une charge totale de 13 heures.", "buttonLabel": "Voir le certificat", "verifyLabel": "Vérifier en ligne", "for": "Scientific Mentorship I Participation Certificate" },
+          { "title": "Certificat de langue portugaise (A2)", "description": "Certificat de portugais langue d'accueil, niveau A2, obtenu le 26 mars 2026, avec 150 heures de formation.", "buttonLabel": "Voir le certificat", "for": "portuguese-language-a2-2026" },
+          { "title": "Certificat de participation à IMSA 2026", "description": "Certificat de participation pour la présentation de \"A Proof-of-Concept Physio-Digital Twin for Stress-Aware Shared Micro-Mobility: Public-Data Training, Federated Simulation, and ESP32 Edge Deployment\" à Gizeh, Égypte.", "buttonLabel": "Voir le certificat", "for": "imsa-2026-participation" },
+          { "title": "EAIA 2026 – École avancée d'intelligence artificielle", "description": "Certificat de participation à EAIA 2026 – Advanced School on Artificial Intelligence, tenue à l'Université d'Aveiro.", "buttonLabel": "Voir le certificat", "for": "eaia-2026-participation" }
         ]
       },
       "research": {
@@ -474,7 +494,6 @@
       },
       "publications": {
         "title": "Publications",
-        "lastUpdated": "Mis à jour: 17 juin 2026",
         "categories": [
           { "label": "Toutes" },
           { "label": "Revues et articles" },
@@ -494,11 +513,13 @@
       "service": {
         "title": "Service et mentorat",
         "items": [
-          { "title": "Mentorat scientifique (CHAI I)", "description": "Mentorat de l'étudiant João Bispo (Sciences sociales, humanités, arts et recherche I)." },
-          { "title": "Directeur de mémoire", "description": "Sujet: système d'agriculture intelligente basé sur l'IoT avec suivi en temps réel de l'humidité du sol et de la météo." },
-          { "title": "Co-directeur de mémoire", "description": "Sujet: reconnaissance des émotions en temps réel à partir d'expressions faciales avec apprentissage profond." },
-          { "title": "Présentation de poster: AM2R", "description": "Présentation de \"Smart E-Bike Systems: Integrating Rider-Specific Information to Enhance the Riding Experience\"." },
-          { "title": "Présentation en conférence", "description": "Présentation sur l'intégration de signaux physiologiques issus de wearables dans des solutions de mobilité embarquées (MariaBike)." }
+          { "title": "Membre du comité technique et relecteur", "description": "Comité technique et évaluation par les pairs pour ICMEE 2026.", "linkLabel": "Site de la conférence", "for": "Technical Committee Member and Reviewer" },
+          { "title": "Relecteur", "description": "Évaluation par les pairs pour IWACCE 2026.", "for": "Reviewer" },
+          { "title": "Mentorat scientifique (CHAI I)", "description": "Mentorat de l'étudiant João Bispo (Sciences sociales, humanités, arts et recherche I).", "for": "Scientific Mentorship (CHAI I)" },
+          { "title": "Directeur de mémoire", "description": "Sujet: système d'agriculture intelligente basé sur l'IoT avec suivi en temps réel de l'humidité du sol et de la météo.", "for": "Thesis Supervisor" },
+          { "title": "Co-directeur de mémoire", "description": "Sujet: reconnaissance des émotions en temps réel à partir d'expressions faciales avec apprentissage profond.", "for": "Thesis Co-supervisor" },
+          { "title": "Présentation de poster: AM2R", "description": "Présentation de \"Smart E-Bike Systems: Integrating Rider-Specific Information to Enhance the Riding Experience\".", "for": "Poster Presentation: AM2R" },
+          { "title": "Présentation en conférence", "description": "Présentation sur l'intégration de signaux physiologiques issus de wearables dans des solutions de mobilité embarquées (MariaBike).", "for": "Conference Presentation" }
         ]
       },
       "contact": {
@@ -510,10 +531,13 @@
           { "title": "Adresse", "lines": ["Centre for Mechanical Technology and Automation (TEMA)", "Dept. of Mechanical Engineering", "University of Aveiro, 3810-193", "Aveiro, Portugal"] }
         ],
         "profileLinks": [
-          { "label": "Google Scholar" },
-          { "label": "ORCID" },
-          { "label": "Site personnel" },
-          { "label": "Profil TEMA" }
+          { "label": "Google Scholar", "for": "https://scholar.google.com/citations?user=zcKnGpAAAAAJ" },
+          { "label": "ORCID", "for": "https://orcid.org/0000-0003-0001-1810" },
+          { "label": "Site personnel", "for": "https://tahirkazmi72.github.io/syedtahiralishah" },
+          { "label": "Profil TEMA", "for": "https://www.temaua.pt/pt/pessoas/membros/syed-tahir-ali-shah/" },
+          { "label": "Profil IEETA", "for": "https://www.ieeta.pt/pessoas/syed-tahir-ali-shah/" },
+          { "label": "LinkedIn", "for": "https://pt.linkedin.com/in/syed-tahir-ali-shah-a1582897" },
+          { "label": "ResearchGate", "for": "https://www.researchgate.net/profile/Syed-Tahir-Ali-Shah" }
         ]
       }
     },
@@ -523,14 +547,15 @@
         "description": "مکینیکل انجینئرنگ، ایمبیڈڈ IoT، افیکٹو کمپیوٹنگ، فزیولوجیکل مانیٹرنگ اور اسمارٹ موبیلٹی میں پی ایچ ڈی محقق۔"
       },
       "navigation": [
-        { "label": "تعارف" },
-        { "label": "تعلیم" },
-        { "label": "سرٹیفکیٹس" },
-        { "label": "تحقیق" },
-        { "label": "اشاعتیں" },
-        { "label": "پروجیکٹس" },
-        { "label": "سافٹ ویئر" },
-        { "label": "رابطہ" }
+        { "label": "تعارف", "for": "#bio" },
+        { "label": "تعلیم", "for": "#education" },
+        { "label": "سرٹیفکیٹس", "for": "#certificates" },
+        { "label": "گیلری", "for": "#gallery" },
+        { "label": "تحقیق", "for": "#research" },
+        { "label": "اشاعتیں", "for": "#publications" },
+        { "label": "پروجیکٹس", "for": "#projects" },
+        { "label": "سافٹ ویئر", "for": "#software" },
+        { "label": "رابطہ", "for": "#contact" }
       ],
       "hero": {
         "subtitle": "پی ایچ ڈی محقق",
@@ -564,8 +589,11 @@
         "subtitle": "تعلیمی اور پیشہ ورانہ سرٹیفکیٹس یہاں دکھائے جائیں گے۔",
         "emptyMessage": "سرٹیفکیٹ فائلیں ابھی شامل نہیں ہوئیں۔",
         "items": [
-          { "title": "Best Paper Award سرٹیفکیٹ", "description": "مقالہ CT0805 کے لیے: Physio-Digital Twin for Human-Centered IoT Mobility: A Proof-of-Concept Implementation on the MariaBike Platform.", "buttonLabel": "سرٹیفکیٹ دیکھیں" },
-          { "title": "Scientific Mentorship I شرکت کا سرٹیفکیٹ", "description": "Scientific Mentorship I Program، CHAI I میں scientific mentor کے طور پر 13 گھنٹوں کی شرکت کا سرٹیفکیٹ۔", "buttonLabel": "سرٹیفکیٹ دیکھیں", "verifyLabel": "آن لائن تصدیق" }
+          { "title": "Best Paper Award سرٹیفکیٹ", "description": "مقالہ CT0805 کے لیے: Physio-Digital Twin for Human-Centered IoT Mobility: A Proof-of-Concept Implementation on the MariaBike Platform.", "buttonLabel": "سرٹیفکیٹ دیکھیں", "for": "best-paper-jps-2026" },
+          { "title": "Scientific Mentorship I شرکت کا سرٹیفکیٹ", "description": "Scientific Mentorship I Program، CHAI I میں scientific mentor کے طور پر 13 گھنٹوں کی شرکت کا سرٹیفکیٹ۔", "buttonLabel": "سرٹیفکیٹ دیکھیں", "verifyLabel": "آن لائن تصدیق", "for": "Scientific Mentorship I Participation Certificate" },
+          { "title": "پرتگالی زبان کا سرٹیفکیٹ (A2)", "description": "پرتگالی زبان (A2 لیول) کا سرٹیفکیٹ، 26 مارچ 2026 کو مکمل، 150 تربیتی گھنٹے۔", "buttonLabel": "سرٹیفکیٹ دیکھیں", "for": "portuguese-language-a2-2026" },
+          { "title": "IMSA 2026 شرکت کا سرٹیفکیٹ", "description": "گیزا، مصر میں \"A Proof-of-Concept Physio-Digital Twin for Stress-Aware Shared Micro-Mobility: Public-Data Training, Federated Simulation, and ESP32 Edge Deployment\" پیش کرنے پر شرکت کا سرٹیفکیٹ۔", "buttonLabel": "سرٹیفکیٹ دیکھیں", "for": "imsa-2026-participation" },
+          { "title": "EAIA 2026 ایڈوانسڈ اسکول آن آرٹیفیشل انٹیلیجنس", "description": "یونیورسٹی آف اویرو میں منعقدہ EAIA 2026 – Advanced School on Artificial Intelligence میں شرکت کا سرٹیفکیٹ۔", "buttonLabel": "سرٹیفکیٹ دیکھیں", "for": "eaia-2026-participation" }
         ]
       },
       "research": {
@@ -588,7 +616,6 @@
       },
       "publications": {
         "title": "اشاعتیں",
-        "lastUpdated": "اپ ڈیٹ: 17 جون 2026",
         "categories": [
           { "label": "تمام" },
           { "label": "جرنلز اور مضامین" },
@@ -608,11 +635,13 @@
       "service": {
         "title": "سروس اور رہنمائی",
         "items": [
-          { "title": "Scientific Mentorship (CHAI I)", "description": "طالب علم João Bispo کی رہنمائی (Social Sciences, Humanities, Arts, and Research I)." },
-          { "title": "تھیسس سپروائزر", "description": "موضوع: IoT-based smart farming system with real-time soil moisture and weather monitoring." },
-          { "title": "تھیسس کو-سپروائزر", "description": "موضوع: deep learning کے ذریعے facial expressions سے real-time emotion recognition." },
-          { "title": "Poster presentation: AM2R", "description": "\"Smart E-Bike Systems: Integrating Rider-Specific Information to Enhance the Riding Experience\" پیش کیا۔" },
-          { "title": "کانفرنس پریزنٹیشن", "description": "Wearables سے physiological signals کو embedded mobility solutions (MariaBike) میں integrate کرنے پر presentation." }
+          { "title": "ٹیکنیکل کمیٹی ممبر اور ریویوور", "description": "ICMEE 2026 کے لیے ٹیکنیکل کمیٹی اور peer-review خدمات۔", "linkLabel": "کانفرنس ویب سائٹ", "for": "Technical Committee Member and Reviewer" },
+          { "title": "ریویوور", "description": "IWACCE 2026 کے لیے peer-review خدمات۔", "for": "Reviewer" },
+          { "title": "Scientific Mentorship (CHAI I)", "description": "طالب علم João Bispo کی رہنمائی (Social Sciences, Humanities, Arts, and Research I).", "for": "Scientific Mentorship (CHAI I)" },
+          { "title": "تھیسس سپروائزر", "description": "موضوع: IoT-based smart farming system with real-time soil moisture and weather monitoring.", "for": "Thesis Supervisor" },
+          { "title": "تھیسس کو-سپروائزر", "description": "موضوع: deep learning کے ذریعے facial expressions سے real-time emotion recognition.", "for": "Thesis Co-supervisor" },
+          { "title": "Poster presentation: AM2R", "description": "\"Smart E-Bike Systems: Integrating Rider-Specific Information to Enhance the Riding Experience\" پیش کیا۔", "for": "Poster Presentation: AM2R" },
+          { "title": "کانفرنس پریزنٹیشن", "description": "Wearables سے physiological signals کو embedded mobility solutions (MariaBike) میں integrate کرنے پر presentation.", "for": "Conference Presentation" }
         ]
       },
       "contact": {
@@ -624,10 +653,13 @@
           { "title": "پتہ", "lines": ["Centre for Mechanical Technology and Automation (TEMA)", "Dept. of Mechanical Engineering", "University of Aveiro, 3810-193", "Aveiro, Portugal"] }
         ],
         "profileLinks": [
-          { "label": "Google Scholar" },
-          { "label": "ORCID" },
-          { "label": "ذاتی ویب سائٹ" },
-          { "label": "TEMA پروفائل" }
+          { "label": "Google Scholar", "for": "https://scholar.google.com/citations?user=zcKnGpAAAAAJ" },
+          { "label": "ORCID", "for": "https://orcid.org/0000-0003-0001-1810" },
+          { "label": "ذاتی ویب سائٹ", "for": "https://tahirkazmi72.github.io/syedtahiralishah" },
+          { "label": "TEMA پروفائل", "for": "https://www.temaua.pt/pt/pessoas/membros/syed-tahir-ali-shah/" },
+          { "label": "IEETA پروفائل", "for": "https://www.ieeta.pt/pessoas/syed-tahir-ali-shah/" },
+          { "label": "LinkedIn", "for": "https://pt.linkedin.com/in/syed-tahir-ali-shah-a1582897" },
+          { "label": "ResearchGate", "for": "https://www.researchgate.net/profile/Syed-Tahir-Ali-Shah" }
         ]
       }
     }

@@ -271,17 +271,6 @@
       {
         "category": "journal",
         "year": 2026,
-        "status": "Submitted (2026)",
-        "statusType": "submitted",
-        "title": "Mechanical Properties of Novel Biaxial Non-Crimp Fabrics for Sustainable 2-Wheeled Electrical Vehicles",
-        "venue": "Journal Article",
-        "authors": "G. Constantinescu, A. Horovistiz, Syed Tahir Ali Shah, J.P. Santos, M.C. Coelho, J.M. Cardoso, R.B. Figueiredo, et al.",
-        "note": "Corresponding author: Gabriel Constantinescu",
-        "source": "cienciavitae"
-      },
-      {
-        "category": "journal",
-        "year": 2026,
         "status": "Published (2026)",
         "statusType": "published",
         "title": "Tensile and Flexural Behavior of Biaxial Non-Crimp-Fabric Composites for Two-Wheeled Electric-Vehicle Chassis",
@@ -363,27 +352,6 @@
         "source": "cienciavitae, orcid",
         "url": "https://www.spmateriais.pt/_files/ugd/f3aad1_5974cc032abe481daf192a4925c588b1.pdf",
         "linkLabel": "Read Article"
-      },
-      {
-        "category": "journal",
-        "year": 2025,
-        "status": "Submitted (2025)",
-        "statusType": "submitted",
-        "title": "Tensile Properties of Sustainable Biaxial Non-Crimp Fabrics for 2-Wheeled Electrical Vehicle Chassis",
-        "venue": "Journal Article",
-        "authors": "Syed Tahir Ali Shah, G. Constantinescu, A. Horovistiz, J.P.O. Santos, A.M.B. Pereira, M.S. Henriques.",
-        "note": "Corresponding author: Gabriel Constantinescu",
-        "source": "cienciavitae, orcid"
-      },
-      {
-        "category": "journal",
-        "year": 2025,
-        "status": "Submitted - Open Access (2025)",
-        "statusType": "submitted",
-        "title": "Wearable-Driven Adaptive Lighting Control for Smart Homes: A Scalable, Physiology-Aware IoT Architecture",
-        "venue": "Journal Article",
-        "authors": "Syed Tahir Ali Shah, J.M. Fernandes, J.P. Santos, G. Constantinescu, A.B. Pereira, M.S. Henriques.",
-        "source": "cienciavitae, orcid"
       },
       {
         "category": "journal",
@@ -644,16 +612,6 @@
         "venue": "TEchMA 2025 - New frontiers in mechanical engineering, Aveiro",
         "authors": "G. Constantinescu, A. Horovistiz, Syed Tahir Ali Shah, J.P.O. Santos, A.M.B. Pereira, J.P. Alves, S. Lu\u00eds, M.S. Henriques.",
         "source": "orcid"
-      },
-      {
-        "category": "conference",
-        "year": 2025,
-        "title": "FROM NET-NEUTRAL TO NET-POSITIVE: A BLOCKCHAIN-ENABLED REGENERATIVE FRAMEWORK (BERF) FOR THE TOURISM-ENERGY NEXUS",
-        "venue": "APEEN2026: 9th Annual APEEN Conference",
-        "authors": "Sumera Javaid, Syed Tahir Ali Shah, Robaina, Margarita",
-        "source": "orcid",
-        "status": "Published (2025)",
-        "statusType": "published"
       },
       {
         "category": "conference",

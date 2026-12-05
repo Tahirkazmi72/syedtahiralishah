@@ -208,6 +208,22 @@ STATUS_OVERRIDES = {
 }
 
 
+# Works kept off the website even though Ciencia Vitae / ORCID still list them:
+# old "Submitted" versions superseded by published papers, and the earlier
+# APEEN abstract title. Keyed by normalized title prefix.
+EXCLUDED_TITLE_PREFIXES = (
+    "wearabledrivenadaptivelightingcontrolforsmarthomes",
+    "mechanicalpropertiesofnovelbiaxialnoncrimpfabrics",
+    "tensilepropertiesofsustainablebiaxialnoncrimpfabrics",
+    "fromnetneutraltonetpositive",
+)
+
+
+def is_excluded(publication: dict) -> bool:
+    key = normalize_key(publication.get("title", ""))
+    return any(key.startswith(prefix) for prefix in EXCLUDED_TITLE_PREFIXES)
+
+
 def apply_status(publication: dict) -> dict:
     key = normalize_key(publication.get("title", ""))
     category = publication.get("category", "")
@@ -751,7 +767,9 @@ def main() -> int:
     merged = merge_publications(existing, cv_synced)
     if orcid_synced:
         merged = merge_publications(merged, orcid_synced)
-    data["publications"]["items"] = dedupe_merged_publications(merged)
+    data["publications"]["items"] = [
+        item for item in dedupe_merged_publications(merged) if not is_excluded(item)
+    ]
     data["publications"]["lastUpdated"] = formatted_update_date()
 
     if args.dry_run:

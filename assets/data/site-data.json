@@ -103,7 +103,10 @@
         "description": "For paper CT0805: Physio-Digital Twin for Human-Centered IoT Mobility: A Proof-of-Concept Implementation on the MariaBike Platform.",
         "file": "assets/certificates/best-paper-jps-2026.pdf",
         "thumbnail": "assets/certificates/best-paper-jps-2026.png",
-        "buttonLabel": "View Certificate"
+        "buttonLabel": "View Certificate",
+        "verifyUrl": "https://www.ua.pt/pt/noticias/16/97716",
+        "verifyLabel": "University of Aveiro news",
+        "verifyIcon": "fas fa-newspaper"
       },
       {
         "title": "Scientific Mentorship I Participation Certificate",
@@ -439,6 +442,7 @@
         "linkLabel": "Read Article",
         "note": "Best Paper Award; corresponding author: Syed Tahir Ali Shah.",
         "certificateId": "best-paper-jps-2026",
+        "newsUrl": "https://www.ua.pt/pt/noticias/16/97716",
         "source": "orcid"
       },
       {

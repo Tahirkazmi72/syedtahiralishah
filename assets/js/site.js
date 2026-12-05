@@ -195,7 +195,9 @@ function updateThemeToggle() {
   toggle.setAttribute("aria-pressed", String(isDark));
   toggle.innerHTML = "";
   appendIcon(toggle, isDark ? "fas fa-sun" : "fas fa-moon");
-  toggle.appendChild(document.createTextNode(isDark ? uiText("themeLight", "Light") : uiText("themeDark", "Dark")));
+  const label = createElement("span", "theme-label", isDark ? uiText("themeLight", "Light") : uiText("themeDark", "Dark"));
+  toggle.appendChild(label);
+  toggle.title = toggle.getAttribute("aria-label");
 }
 
 function applyTheme(theme, persist = false) {
@@ -1203,7 +1205,7 @@ function bindInteractions() {
   });
 
   window.addEventListener("resize", () => {
-    if (window.innerWidth > 1200) closeNavigation();
+    if (window.innerWidth > 1280) closeNavigation();
   });
 
   document.addEventListener("click", (event) => {

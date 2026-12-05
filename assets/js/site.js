@@ -85,6 +85,16 @@ function mergeArray(baseArray, overrideArray) {
     return cloneValue(overrideArray);
   }
 
+  // Translated items that name their English item with "for" are matched by key,
+  // so adding or reordering items in site-data.json never shifts translations.
+  if (overrideArray.some((item) => item.for)) {
+    const byKey = new Map(overrideArray.filter((item) => item.for).map(({ for: key, ...rest }) => [key, rest]));
+    return baseArray.map((item) => {
+      const override = byKey.get(arrayItemKey(item));
+      return override ? deepMerge(item, override) : cloneValue(item);
+    });
+  }
+
   return baseArray.map((item, index) => (
     overrideArray[index] ? deepMerge(item, overrideArray[index]) : cloneValue(item)
   ));
@@ -105,9 +115,28 @@ function deepMerge(base, override) {
   return merged;
 }
 
+function arrayItemKey(item) {
+  return item.id || item.href || item.title || item.label;
+}
+
+const UPDATED_PREFIX = { en: "Updated", pt: "Atualizado", es: "Actualizado", fr: "Mis à jour", ur: "اپ ڈیٹ" };
+
+// site-data.json carries "Updated: December 5, 2026" (written by the sync job);
+// show the same date in the selected language.
+function localizedUpdateDate(value) {
+  const date = new Date(String(value || "").replace(/^[^:]*:\s*/, ""));
+  if (Number.isNaN(date.getTime()) || state.language === "en") return value;
+  const formatted = new Intl.DateTimeFormat(state.language, { day: "numeric", month: "long", year: "numeric" }).format(date);
+  return `${UPDATED_PREFIX[state.language] || UPDATED_PREFIX.en}: ${formatted}`;
+}
+
 function localizedData() {
   const content = translationData?.content?.[state.language];
-  return content ? deepMerge(baseData, content) : cloneValue(baseData);
+  const data = content ? deepMerge(baseData, content) : cloneValue(baseData);
+  if (data.publications) {
+    data.publications.lastUpdated = localizedUpdateDate(baseData.publications?.lastUpdated);
+  }
+  return data;
 }
 
 function uiText(key, fallback) {

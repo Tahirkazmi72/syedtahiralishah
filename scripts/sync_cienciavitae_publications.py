@@ -33,6 +33,7 @@ PHYSIO_TWIN_DOI = "10.1145/3803291.3803295"
 PHYSIO_TWIN_VENUE = "2026 The 9th International Conference on Information and Computer Technologies (ICICT 2026), Honolulu-Hawaii"
 PHYSIO_TWIN_AUTHORS = "Syed Tahir Ali Shah, J.P. Santos, Gabriel Constantinescu, Jos\u00e9 M. Fernandes, A.B. Pereira."
 PHYSIO_TWIN_NOTE = "Best Paper Award; corresponding author: Syed Tahir Ali Shah."
+PHYSIO_TWIN_NEWS_URL = "https://www.ua.pt/pt/noticias/16/97716"
 PHYSIO_TWIN_CERTIFICATE_ID = "best-paper-jps-2026"
 STRESS_ANALYTICS_TITLE = "Urban Biometrics in Motion: A Longitudinal Sensor Fusion Framework for Quantifying Traffic-Induced Stress in Micromobility Environments"
 STRESS_ANALYTICS_DOI = "10.1145/3801839.3801849"
@@ -285,6 +286,7 @@ def _apply_title_overrides(publication: dict) -> dict:
             "linkLabel": "Read Article",
             "note": PHYSIO_TWIN_NOTE,
             "certificateId": PHYSIO_TWIN_CERTIFICATE_ID,
+            "newsUrl": PHYSIO_TWIN_NEWS_URL,
         }
     )
     return updated

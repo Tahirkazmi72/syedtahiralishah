@@ -1,0 +1,38 @@
+name: Deploy to Firebase Hosting
+
+# Publishes the site to https://syedtahiralishah.web.app
+# - on every push to main
+# - after the publications sync workflow (its bot commits do not trigger "push" workflows)
+# - or by hand from the Actions tab
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Sync publications from Ciencia Vitae and ORCID"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: firebase-deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Deploy
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_SYEDTAHIRALISHAH }}
+          projectId: syedtahiralishah
+          channelId: live

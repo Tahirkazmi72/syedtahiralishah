@@ -232,7 +232,8 @@
           { "title": "Certificado de participação em Mentoria Científica I", "description": "Certificado de participação como mentor científico no Programa Mentoria Científica I, CHAI I, com carga total de 13 horas.", "buttonLabel": "Ver certificado", "verifyLabel": "Verificar online", "for": "Scientific Mentorship I Participation Certificate" },
           { "title": "Certificado de Língua Portuguesa (A2)", "description": "Certificado de Português Língua de Acolhimento, nível A2, concluído a 26 de março de 2026, com 150 horas de formação.", "buttonLabel": "Ver certificado", "for": "portuguese-language-a2-2026" },
           { "title": "Certificado de participação na IMSA 2026", "description": "Certificado de participação pela apresentação de \"A Proof-of-Concept Physio-Digital Twin for Stress-Aware Shared Micro-Mobility: Public-Data Training, Federated Simulation, and ESP32 Edge Deployment\" em Gizé, Egito.", "buttonLabel": "Ver certificado", "for": "imsa-2026-participation" },
-          { "title": "EAIA 2026 – Escola Avançada de Inteligência Artificial", "description": "Certificado de participação na EAIA 2026 – Advanced School on Artificial Intelligence, realizada na Universidade de Aveiro.", "buttonLabel": "Ver certificado", "for": "eaia-2026-participation" }
+          { "title": "EAIA 2026 – Escola Avançada de Inteligência Artificial", "description": "Certificado de participação na EAIA 2026 – Advanced School on Artificial Intelligence, realizada na Universidade de Aveiro.", "buttonLabel": "Ver certificado", "for": "eaia-2026-participation" },
+          { "title": "Certificado de participação na ICECER 2026", "description": "Certificado de participação pela apresentação oral do artigo 235, \"DomainGuard-Tiny: A Motion-Aware Cross-Dataset Evaluation Framework and ESP32-Based Prototype for Reliable Smart E-Bike Rider Monitoring\", em Istambul, Turquia.", "buttonLabel": "Ver certificado", "for": "icecer-2026-participation" }
         ]
       },
       "research": {
@@ -354,7 +355,8 @@
           { "title": "Certificado de participación en Mentoría Científica I", "description": "Certificado de participación como mentor científico en el Programa de Mentoría Científica I, CHAI I, con una carga total de 13 horas.", "buttonLabel": "Ver certificado", "verifyLabel": "Verificar en línea", "for": "Scientific Mentorship I Participation Certificate" },
           { "title": "Certificado de Lengua Portuguesa (A2)", "description": "Certificado de portugués como lengua de acogida, nivel A2, completado el 26 de marzo de 2026, con 150 horas de formación.", "buttonLabel": "Ver certificado", "for": "portuguese-language-a2-2026" },
           { "title": "Certificado de participación en IMSA 2026", "description": "Certificado de participación por la presentación de \"A Proof-of-Concept Physio-Digital Twin for Stress-Aware Shared Micro-Mobility: Public-Data Training, Federated Simulation, and ESP32 Edge Deployment\" en Guiza, Egipto.", "buttonLabel": "Ver certificado", "for": "imsa-2026-participation" },
-          { "title": "EAIA 2026 – Escuela Avanzada de Inteligencia Artificial", "description": "Certificado de participación en EAIA 2026 – Advanced School on Artificial Intelligence, celebrada en la Universidad de Aveiro.", "buttonLabel": "Ver certificado", "for": "eaia-2026-participation" }
+          { "title": "EAIA 2026 – Escuela Avanzada de Inteligencia Artificial", "description": "Certificado de participación en EAIA 2026 – Advanced School on Artificial Intelligence, celebrada en la Universidad de Aveiro.", "buttonLabel": "Ver certificado", "for": "eaia-2026-participation" },
+          { "title": "Certificado de participación en ICECER 2026", "description": "Certificado de participación por la presentación oral del artículo 235, \"DomainGuard-Tiny: A Motion-Aware Cross-Dataset Evaluation Framework and ESP32-Based Prototype for Reliable Smart E-Bike Rider Monitoring\", en Estambul, Turquía.", "buttonLabel": "Ver certificado", "for": "icecer-2026-participation" }
         ]
       },
       "research": {
@@ -476,7 +478,8 @@
           { "title": "Certificat de participation au mentorat scientifique I", "description": "Certificat de participation en tant que mentor scientifique au programme Mentorat scientifique I, CHAI I, avec une charge totale de 13 heures.", "buttonLabel": "Voir le certificat", "verifyLabel": "Vérifier en ligne", "for": "Scientific Mentorship I Participation Certificate" },
           { "title": "Certificat de langue portugaise (A2)", "description": "Certificat de portugais langue d'accueil, niveau A2, obtenu le 26 mars 2026, avec 150 heures de formation.", "buttonLabel": "Voir le certificat", "for": "portuguese-language-a2-2026" },
           { "title": "Certificat de participation à IMSA 2026", "description": "Certificat de participation pour la présentation de \"A Proof-of-Concept Physio-Digital Twin for Stress-Aware Shared Micro-Mobility: Public-Data Training, Federated Simulation, and ESP32 Edge Deployment\" à Gizeh, Égypte.", "buttonLabel": "Voir le certificat", "for": "imsa-2026-participation" },
-          { "title": "EAIA 2026 – École avancée d'intelligence artificielle", "description": "Certificat de participation à EAIA 2026 – Advanced School on Artificial Intelligence, tenue à l'Université d'Aveiro.", "buttonLabel": "Voir le certificat", "for": "eaia-2026-participation" }
+          { "title": "EAIA 2026 – École avancée d'intelligence artificielle", "description": "Certificat de participation à EAIA 2026 – Advanced School on Artificial Intelligence, tenue à l'Université d'Aveiro.", "buttonLabel": "Voir le certificat", "for": "eaia-2026-participation" },
+          { "title": "Certificat de participation à ICECER 2026", "description": "Certificat de participation pour la présentation orale de l'article 235, \"DomainGuard-Tiny: A Motion-Aware Cross-Dataset Evaluation Framework and ESP32-Based Prototype for Reliable Smart E-Bike Rider Monitoring\", à Istanbul, Turquie.", "buttonLabel": "Voir le certificat", "for": "icecer-2026-participation" }
         ]
       },
       "research": {
@@ -598,7 +601,8 @@
           { "title": "Scientific Mentorship I شرکت کا سرٹیفکیٹ", "description": "Scientific Mentorship I Program، CHAI I میں scientific mentor کے طور پر 13 گھنٹوں کی شرکت کا سرٹیفکیٹ۔", "buttonLabel": "سرٹیفکیٹ دیکھیں", "verifyLabel": "آن لائن تصدیق", "for": "Scientific Mentorship I Participation Certificate" },
           { "title": "پرتگالی زبان کا سرٹیفکیٹ (A2)", "description": "پرتگالی زبان (A2 لیول) کا سرٹیفکیٹ، 26 مارچ 2026 کو مکمل، 150 تربیتی گھنٹے۔", "buttonLabel": "سرٹیفکیٹ دیکھیں", "for": "portuguese-language-a2-2026" },
           { "title": "IMSA 2026 شرکت کا سرٹیفکیٹ", "description": "گیزا، مصر میں \"A Proof-of-Concept Physio-Digital Twin for Stress-Aware Shared Micro-Mobility: Public-Data Training, Federated Simulation, and ESP32 Edge Deployment\" پیش کرنے پر شرکت کا سرٹیفکیٹ۔", "buttonLabel": "سرٹیفکیٹ دیکھیں", "for": "imsa-2026-participation" },
-          { "title": "EAIA 2026 ایڈوانسڈ اسکول آن آرٹیفیشل انٹیلیجنس", "description": "یونیورسٹی آف اویرو میں منعقدہ EAIA 2026 – Advanced School on Artificial Intelligence میں شرکت کا سرٹیفکیٹ۔", "buttonLabel": "سرٹیفکیٹ دیکھیں", "for": "eaia-2026-participation" }
+          { "title": "EAIA 2026 ایڈوانسڈ اسکول آن آرٹیفیشل انٹیلیجنس", "description": "یونیورسٹی آف اویرو میں منعقدہ EAIA 2026 – Advanced School on Artificial Intelligence میں شرکت کا سرٹیفکیٹ۔", "buttonLabel": "سرٹیفکیٹ دیکھیں", "for": "eaia-2026-participation" },
+          { "title": "ICECER 2026 شرکت کا سرٹیفکیٹ", "description": "استنبول، ترکیہ میں مقالہ 235، \"DomainGuard-Tiny: A Motion-Aware Cross-Dataset Evaluation Framework and ESP32-Based Prototype for Reliable Smart E-Bike Rider Monitoring\" کی زبانی پریزنٹیشن پر شرکت کا سرٹیفکیٹ۔", "buttonLabel": "سرٹیفکیٹ دیکھیں", "for": "icecer-2026-participation" }
         ]
       },
       "research": {

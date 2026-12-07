@@ -148,6 +148,16 @@
         "file": "assets/certificates/eaia-2026-participation.pdf",
         "thumbnail": "assets/certificates/eaia-2026-participation.png",
         "buttonLabel": "View Certificate"
+      },
+      {
+        "id": "icecer-2026-participation",
+        "title": "ICECER 2026 Participation Certificate",
+        "issuer": "International Conference on Electrical and Computer Engineering Researches (ICECER 2026)",
+        "date": "December 3-5, 2026",
+        "description": "Certificate of participation for the oral presentation of paper 235, \"DomainGuard-Tiny: A Motion-Aware Cross-Dataset Evaluation Framework and ESP32-Based Prototype for Reliable Smart E-Bike Rider Monitoring\", in Istanbul, Türkiye.",
+        "file": "assets/certificates/icecer-2026-participation.pdf",
+        "thumbnail": "assets/certificates/icecer-2026-participation.jpg",
+        "buttonLabel": "View Certificate"
       }
     ]
   },
@@ -155,6 +165,22 @@
     "title": "Gallery",
     "subtitle": "Selected photos from research visits, summer schools, workshops, and academic activities.",
     "items": [
+      {
+        "title": "Presenting DomainGuard-Tiny at ICECER 2026, Istanbul, Türkiye",
+        "date": "2026",
+        "category": "Conference",
+        "description": "Oral presentation of \"DomainGuard-Tiny\" at the IEEE International Conference on Electrical and Computer Engineering Researches (ICECER 2026), Istanbul, Türkiye",
+        "image": "assets/images/icecer-2026-presentation.jpeg",
+        "alt": "Syed Tahir Ali Shah presenting the DomainGuard-Tiny paper at ICECER 2026 in Istanbul"
+      },
+      {
+        "title": "Receiving the ICECER 2026 Presentation Certificate, Istanbul, Türkiye",
+        "date": "2026",
+        "category": "Conference",
+        "description": "Receiving the certificate of participation after presenting at ICECER 2026, Istanbul, Türkiye",
+        "image": "assets/images/icecer-2026-certificate.jpeg",
+        "alt": "Syed Tahir Ali Shah receiving his presentation certificate from the session chair at ICECER 2026"
+      },
       {
         "title": "EAIA 2026 Advanced School on Artificial Intelligence, University of Aveiro, Portugal",
         "date": "2026",

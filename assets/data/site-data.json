@@ -150,6 +150,48 @@
         "buttonLabel": "View Certificate"
       },
       {
+        "id": "icmee-2026-reviewer",
+        "title": "ICMEE 2026 Reviewer Certificate",
+        "issuer": "International Conference on Mechatronics and Electrical Engineering (ICMEE 2026)",
+        "date": "August 14-15, 2026",
+        "description": "Certificate of reviewer in recognition of reviewing contributions to ICMEE 2026, Wuhan, China.",
+        "file": "assets/certificates/icmee-2026-reviewer.pdf",
+        "thumbnail": "assets/certificates/icmee-2026-reviewer.jpg",
+        "buttonLabel": "View Certificate"
+      },
+      {
+        "id": "techma-2026-participation",
+        "title": "TEchMA 2026 Participation Certificate",
+        "issuer": "TEchMA 2026 - Engineering Sustainable Futures: Materials, Systems and Technologies for Society (TEMA, University of Aveiro)",
+        "date": "September 16, 2026",
+        "description": "Certificate of participation in the TEchMA 2026 international conference, held in Aveiro, Portugal.",
+        "file": "assets/certificates/techma-2026-participation.pdf",
+        "thumbnail": "assets/certificates/techma-2026-participation.jpg",
+        "buttonLabel": "View Certificate"
+      },
+      {
+        "id": "eurodiversity-youthpass-2026",
+        "title": "EUROdiversity Seminar - Youthpass Certificate (Erasmus+)",
+        "issuer": "KAEBNAI - Erasmus+ Youthpass",
+        "date": "September 21-27, 2026",
+        "description": "Youthpass certificate of participation in the EUROdiversity seminar for the exchange of resources and good practices based on culture in favour of inclusion and diversity, Zarautz, Spain.",
+        "file": "assets/certificates/eurodiversity-youthpass-2026.pdf",
+        "thumbnail": "assets/certificates/eurodiversity-youthpass-2026.jpg",
+        "buttonLabel": "View Certificate",
+        "verifyUrl": "https://www.youthpass.eu/verify",
+        "verifyLabel": "Verify on Youthpass (ID 41BD-7CJY-N7FN-RUEF)"
+      },
+      {
+        "id": "isasf-2026-participation",
+        "title": "ISASF 2026 Paper Presentation Certificate",
+        "issuer": "International Conference on Intelligent Sensing and Autonomous Systems for Sustainable Future (ISASF 2026), IEEE NSW Section",
+        "date": "November 19, 2026",
+        "description": "Certificate of participation for presenting the paper \"TrustGuard-Mobility: Tamper-Aware and Uncertainty-Gated Edge AI for Physiology-Aware Smart E-Bikes\" at Western Sydney University, Sydney, Australia.",
+        "file": "assets/certificates/isasf-2026-participation.pdf",
+        "thumbnail": "assets/certificates/isasf-2026-participation.jpg",
+        "buttonLabel": "View Certificate"
+      },
+      {
         "id": "icecer-2026-participation",
         "title": "ICECER 2026 Participation Certificate",
         "issuer": "International Conference on Electrical and Computer Engineering Researches (ICECER 2026)",

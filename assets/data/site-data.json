@@ -150,6 +150,26 @@
         "buttonLabel": "View Certificate"
       },
       {
+        "id": "edua-immersive-week-2023",
+        "title": "1st EDUA Immersive Week 2023/2024 Certificate",
+        "issuer": "Doctoral School of the University of Aveiro (EDUA)",
+        "date": "November 6-10, 2023",
+        "description": "Certificate of attendance at the 1st Immersive Week 2023/2024 of the Doctoral School, held at the University of Aveiro, Portugal.",
+        "file": "assets/certificates/edua-immersive-week-2023.pdf",
+        "thumbnail": "assets/certificates/edua-immersive-week-2023.jpg",
+        "buttonLabel": "View Certificate"
+      },
+      {
+        "id": "techma-2024-oral-presentation",
+        "title": "TEchMA 2024 Oral Presentation Certificate",
+        "issuer": "TEchMA 2024 - 7th International Conference on Technologies for the Wellbeing and Sustainable Manufacturing Solutions (TEMA, University of Aveiro)",
+        "date": "June 6-7, 2024",
+        "description": "Certificate of oral presentation of the work \"Extending IoT Networks with the Human Factor: An Example for an E-bike Scenario\" at the Department of Mechanical Engineering, University of Aveiro, Portugal.",
+        "file": "assets/certificates/techma-2024-oral-presentation.pdf",
+        "thumbnail": "assets/certificates/techma-2024-oral-presentation.jpg",
+        "buttonLabel": "View Certificate"
+      },
+      {
         "id": "icmee-2026-reviewer",
         "title": "ICMEE 2026 Reviewer Certificate",
         "issuer": "International Conference on Mechatronics and Electrical Engineering (ICMEE 2026)",

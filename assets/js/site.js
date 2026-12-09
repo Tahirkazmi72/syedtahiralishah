@@ -1053,32 +1053,31 @@ function renderPublications() {
   matches.forEach((item) => list.appendChild(createPublicationItem(item)));
 }
 
-function renderSoftware() {
-  const software = siteData.software;
-  const showcase = $("#software-showcase");
+function buildShowcase(item, showcase) {
   const info = createElement("div", "software-info");
   const frame = createElement("div", "slideshow-frame");
 
-  setText("#software-title", software.title);
-  setText("#projects-title", software.projectsTitle);
-
   info.dataset.aos = "fade-right";
-  info.appendChild(createElement("span", "badge", software.featured.badge));
-  info.appendChild(createElement("h3", null, software.featured.title));
-  info.appendChild(createElement("p", null, software.featured.description));
+  info.appendChild(createElement("span", "badge", item.badge));
+  info.appendChild(createElement("h3", null, item.title));
+  info.appendChild(createElement("p", null, item.description));
 
   const features = createElement("ul", "feature-list");
-  software.featured.features.forEach((feature) => {
+  item.features.forEach((feature) => {
     const li = document.createElement("li");
     appendIcon(li, "fas fa-check-circle");
     li.append(document.createTextNode(feature));
     features.appendChild(li);
   });
   info.appendChild(features);
-  info.appendChild(createButtonLink(software.featured.cta));
+  const actions = createElement("div", "software-actions");
+  [].concat(item.cta || []).forEach((cta, index) => {
+    actions.appendChild(createButtonLink(cta, index ? "btn-outline" : ""));
+  });
+  info.appendChild(actions);
 
   frame.dataset.aos = "fade-left";
-  software.featured.images.forEach((image, index) => {
+  item.images.forEach((image, index) => {
     const img = document.createElement("img");
     img.src = image.src;
     img.alt = image.alt;
@@ -1090,6 +1089,26 @@ function renderSoftware() {
 
   showcase.innerHTML = "";
   showcase.append(info, frame);
+}
+
+function renderSoftware() {
+  const software = siteData.software;
+  const showcase = $("#software-showcase");
+
+  setText("#software-title", software.title);
+  setText("#projects-title", software.projectsTitle);
+
+  buildShowcase(software.featured, showcase);
+
+  // Further software items, each in its own showcase row under the featured one.
+  $$(".software-showcase.extra").forEach((row) => row.remove());
+  let anchor = showcase;
+  (software.more || []).forEach((item) => {
+    const row = createElement("div", "software-showcase extra");
+    buildShowcase(item, row);
+    anchor.after(row);
+    anchor = row;
+  });
 
   const projectGrid = $("#project-grid");
   projectGrid.innerHTML = "";
@@ -1310,7 +1329,7 @@ function renderSite() {
   bindInteractions();
   observeSections();
   startSlideshow($("#hero-bg"), 6000);
-  startSlideshow($(".slideshow-frame"), 4000);
+  $$(".slideshow-frame").forEach((frame) => startSlideshow(frame, 4000));
 
   if (window.AOS) {
     window.AOS.init({

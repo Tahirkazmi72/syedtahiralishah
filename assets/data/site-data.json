@@ -740,6 +740,44 @@
   "software": {
     "title": "Projects & Software",
     "projectsTitle": "Key Research Projects",
+    "more": [
+      {
+        "badge": "Chrome Extension · Free",
+        "title": "Scholar Profile Insights",
+        "description": "A free Chrome extension that adds an insights panel to any Google Scholar profile. Everything is computed in the browser; no account is needed and no data is sent anywhere.",
+        "features": [
+          "Author position: first, middle, last and lead-author share",
+          "Journal quartiles (Q1–Q4) from SCImago",
+          "World's Top 2% Scientists check (Stanford/Elsevier)",
+          "Profile health, citation tracker and CV-ready exports",
+          "Version 0.6 (2026)"
+        ],
+        "cta": [
+          {
+            "label": "Add to Chrome",
+            "href": "https://chromewebstore.google.com/detail/lelgjioblmbgejgbnmngijkhmlpeobii",
+            "icon": "fab fa-chrome",
+            "external": true
+          },
+          {
+            "label": "Source code",
+            "href": "https://github.com/Tahirkazmi72/scholar-profile-insights",
+            "icon": "fab fa-github",
+            "external": true
+          }
+        ],
+        "images": [
+          {
+            "src": "assets/images/software/scholar-profile-insights.png",
+            "alt": "Scholar Profile Insights summary card for a Google Scholar profile"
+          },
+          {
+            "src": "assets/images/software/scholar-profile-insights-tile.png",
+            "alt": "Scholar Profile Insights promotional tile"
+          }
+        ]
+      }
+    ],
     "featured": {
       "badge": "Featured Software",
       "title": "MariaBike Dashboard",

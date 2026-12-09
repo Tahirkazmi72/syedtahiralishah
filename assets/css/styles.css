@@ -1358,6 +1358,22 @@ body.gallery-view #gallery {
   margin-top: 62px;
 }
 
+.software-showcase.extra {
+  margin-top: 72px;
+}
+
+.software-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn.btn-outline {
+  background: transparent;
+  border-color: var(--text-main);
+  color: var(--text-main) !important;
+}
+
 .project-block h3 {
   font-size: 1.7rem;
   margin-bottom: 30px;

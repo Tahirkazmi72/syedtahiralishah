@@ -1117,6 +1117,14 @@ function renderSoftware() {
     card.appendChild(createElement("h3", null, project.title));
     card.appendChild(createElement("p", "project-role", project.role));
     card.appendChild(createElement("p", "pub-meta", project.meta));
+    if (project.links && project.links.length) {
+      const links = createElement("p", "project-links");
+      project.links.forEach((item, index) => {
+        if (index) links.appendChild(document.createTextNode(" · "));
+        links.appendChild(createLink(item, "pub-link"));
+      });
+      card.appendChild(links);
+    }
     projectGrid.appendChild(card);
   });
 }

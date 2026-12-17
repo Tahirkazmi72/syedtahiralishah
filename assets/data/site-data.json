@@ -811,9 +811,13 @@
     },
     "projects": [
       {
-        "title": "FCT BDANA PhD Work Programme (2026-2030)",
-        "role": "PhD Studentship",
-        "meta": "Embedded intelligent systems for personalized and sustainable mobility, developed at the University of Aveiro within the AM2R and MariaBike research context."
+        "title": "EMARIAB: FCT PhD Research Grant (2026-2029)",
+        "role": "Principal Investigator · FCT grant 2025.02573.BDANA",
+        "meta": "EMbedded intelligent systems for A peRsonalIzed And sustainable moBility solution. Funded by Fundação para a Ciência e a Tecnologia (FCT), Portugal; hosted by the University of Aveiro with industry partner MHS, within the AM2R and MariaBike research context.",
+        "links": [
+          { "label": "DOI: 10.54499/2025.02573.BDANA", "href": "https://doi.org/10.54499/2025.02573.BDANA" },
+          { "label": "PTCRIS record", "href": "https://sciproj.ptcris.pt/106347DFA" }
+        ]
       },
       {
         "title": "AM2R Mobilizing Agenda",

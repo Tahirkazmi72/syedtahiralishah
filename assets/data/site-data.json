@@ -220,6 +220,16 @@
         "file": "assets/certificates/icecer-2026-participation.pdf",
         "thumbnail": "assets/certificates/icecer-2026-participation.jpg",
         "buttonLabel": "View Certificate"
+      },
+      {
+        "id": "icacs-2026-oral-presentation",
+        "title": "ICACS 2026 Oral Presentation Certificate",
+        "issuer": "10th International Conference on Algorithms, Computing and Systems (ICACS 2026)",
+        "date": "December 18-20, 2026",
+        "description": "Certificate for the online oral presentation of paper TN0045, \"Cross-Session Heart Rate Calibration Towards a Cyclist Digital Twin: An Open-Data Benchmark\", at ICACS 2026, held in Phuket, Thailand.",
+        "file": "assets/certificates/icacs-2026-oral-presentation.pdf",
+        "thumbnail": "assets/certificates/icacs-2026-oral-presentation.jpg",
+        "buttonLabel": "View Certificate"
       }
     ]
   },

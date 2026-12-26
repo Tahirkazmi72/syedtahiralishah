@@ -17,8 +17,9 @@
   ],
   "cvLink": {
     "label": "CV",
-    "href": "https://www.cienciavitae.pt//F712-C83E-0EFB",
-    "icon": "fas fa-arrow-right"
+    "href": "assets/documents/syed-tahir-ali-shah-europass-cv.pdf",
+    "icon": "fas fa-file-pdf",
+    "newTab": true
   },
   "hero": {
     "subtitle": "Ph.D. Researcher",
@@ -26,7 +27,8 @@
     "summary": "Exploring the intersection of Mechanical Engineering, Embedded Machine Learning, and Affective Computing at the University of Aveiro.",
     "actions": [
       { "label": "Discover My Work", "href": "#bio", "external": false },
-      { "label": "Certificates", "href": "#certificates", "icon": "fas fa-certificate", "external": false }
+      { "label": "Certificates", "href": "#certificates", "icon": "fas fa-certificate", "external": false },
+      { "label": "Europass CV", "href": "assets/documents/syed-tahir-ali-shah-europass-cv.pdf", "icon": "fas fa-file-pdf", "newTab": true }
     ],
     "images": [
       {
@@ -75,6 +77,12 @@
         "title": "B.Sc. Computer Science",
         "organization": "Karakoram International University, Pakistan",
         "description": "Major: Software engineering, database systems, data structures, and algorithm design."
+      },
+      {
+        "date": "2019 (Spring) - 2020 (Autumn)",
+        "title": "B.Ed. (Bachelor of Education, 1.5 years)",
+        "organization": "Allama Iqbal Open University, Islamabad, Pakistan",
+        "description": "Major area: Teacher Education. 54 credit hours, grade A (73%)."
       },
       {
         "date": "Current (From 2026/01/01)",
@@ -790,13 +798,16 @@
     ],
     "featured": {
       "badge": "Featured Software",
-      "title": "MariaBike Dashboard",
-      "description": "Real-Time E-Bike Dashboard with BLE and MQTT Integration. A tool for physiological monitoring in mobility.",
+      "title": "MariaBike: Smart E-Bike Rider App & Fleet System",
+      "description": "A complete smart e-bike system I built with MHSi at the University of Aveiro: a rider app for Android and iPhone, a 4G/Bluetooth smart lock, a lock server, Firebase and an admin website.",
       "features": [
-        "Real-Time Dashboard",
-        "BLE and MQTT Integration",
-        "Android / iOS Compatible",
-        "Version 0.1 (2025)"
+        "Bluetooth smart lock: unlock, lock and beep from the phone (only the rider's assigned lock)",
+        "Rides, ride history and CO₂ savings for every trip",
+        "Find my bike: live 4G location, directions and service-area alerts",
+        "Push alarms when the bike is moved or the lock is tampered with",
+        "Problem reports with photos, in-app messages and shop",
+        "Admin website: live map, remote unlock, tracking, statistics and CSV export",
+        "Flutter (Android / iOS), Firebase, Python lock server · Version 1.1 (2026)"
       ],
       "cta": {
         "label": "Request Demo",
@@ -806,16 +817,8 @@
       },
       "images": [
         {
-          "src": "https://cdn.dribbble.com/userupload/44171614/file/original-1853d6bdbdf73850900f867e2fe9dfbb.png?resize=752x",
-          "alt": "Dashboard interface concept"
-        },
-        {
-          "src": "https://www.chigee.com/cdn/shop/articles/Smart_Digital_Displays_for_Motorcycles_Essential_Upgrade_or_Lavish_Luxury.png?v=1745466648&width=2048",
-          "alt": "Smart vehicle digital display"
-        },
-        {
-          "src": "https://www.hyena-ebike.com/wp-content/uploads/2024/05/HyenaSync-14.png",
-          "alt": "E-bike connected app interface"
+          "src": "assets/images/software/mariabike-app-screens.png",
+          "alt": "MariaBike app screens: home with bike status and unlock, carbon credits, and territory discovery with shop"
         }
       ]
     },
@@ -965,6 +968,12 @@
         "href": "https://www.researchgate.net/profile/Syed-Tahir-Ali-Shah",
         "icon": "fab fa-researchgate",
         "color": "#00a59b"
+      },
+      {
+        "label": "Ciência Vitae",
+        "href": "https://www.cienciavitae.pt/F712-C83E-0EFB",
+        "icon": "fas fa-id-badge",
+        "color": "#0b5394"
       }
     ],
     "socials": [

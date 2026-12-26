@@ -202,7 +202,8 @@
         "summary": "Explorando a interseção entre Engenharia Mecânica, aprendizagem automática embebida e computação afetiva na Universidade de Aveiro.",
         "actions": [
           { "label": "Conhecer o meu trabalho" },
-          { "label": "Certificados" }
+          { "label": "Certificados" },
+          { "label": "CV Europass" }
         ]
       },
       "bio": {
@@ -218,7 +219,7 @@
         "items": [
           { "title": "Doutoramento em Engenharia Mecânica", "description": "Foco: sistemas de mobilidade com IoT sensível às emoções." },
           { "title": "Mestrado em Ciência da Computação", "description": "Classificação: 14/20." },
-          { "title": "Licenciatura em Ciência da Computação", "description": "Áreas principais: engenharia de software, bases de dados, estruturas de dados e desenho de algoritmos." },
+          { "title": "Licenciatura em Ciência da Computação", "description": "Áreas principais: engenharia de software, bases de dados, estruturas de dados e desenho de algoritmos." }, {"title": "Licenciatura em Educação (B.Ed, 1,5 anos)", "description": "Área principal: formação de professores. 54 créditos, nota A (73%)."},
           { "title": "Investigador estagiário", "description": "Instituição de acolhimento: Universidade de Aveiro, Departamento de Engenharia Mecânica." },
           { "title": "Bolseiro", "description": "" }
         ]
@@ -274,8 +275,8 @@
         "projectsTitle": "Projetos de investigação principais",
         "featured": {
           "badge": "Software em destaque",
-          "description": "Dashboard de e-bike em tempo real com integração BLE e MQTT. Uma ferramenta para monitorização fisiológica em mobilidade.",
-          "features": ["Dashboard em tempo real", "Integração BLE e MQTT", "Compatível com Android / iOS", "Versão 0.1 (2025)"],
+          "description": "Um sistema completo de e-bike inteligente que desenvolvi com a MHSi na Universidade de Aveiro: app para Android e iPhone, cadeado inteligente 4G/Bluetooth, servidor do cadeado, Firebase e website de administração.",
+          "features": ["Cadeado inteligente por Bluetooth: abrir, fechar e apitar a partir do telemóvel", "Viagens, histórico e poupança de CO₂ em cada viagem", "Encontrar a bicicleta: localização 4G em tempo real, direções e alertas de área de serviço", "Alarmes push quando a bicicleta é movida ou o cadeado é forçado", "Relatórios de problemas com fotos, mensagens e loja na app", "Website de administração: mapa em tempo real, abertura remota, seguimento, estatísticas e exportação CSV", "Flutter (Android / iOS), Firebase, servidor Python · Versão 1.1 (2026)"],
           "cta": { "label": "Pedir demonstração" }
         }
       },
@@ -332,7 +333,8 @@
         "summary": "Explorando la intersección entre Ingeniería Mecánica, aprendizaje automático embebido y computación afectiva en la Universidad de Aveiro.",
         "actions": [
           { "label": "Conocer mi trabajo" },
-          { "label": "Certificados" }
+          { "label": "Certificados" },
+          { "label": "CV Europass" }
         ]
       },
       "bio": {
@@ -348,7 +350,7 @@
         "items": [
           { "title": "Doctorado en Ingeniería Mecánica", "description": "Enfoque: sistemas de movilidad con IoT sensible a las emociones." },
           { "title": "Máster en Informática", "description": "Clasificación: 14/20." },
-          { "title": "Grado en Informática", "description": "Áreas principales: ingeniería de software, bases de datos, estructuras de datos y diseño de algoritmos." },
+          { "title": "Grado en Informática", "description": "Áreas principales: ingeniería de software, bases de datos, estructuras de datos y diseño de algoritmos." }, {"title": "Grado en Educación (B.Ed, 1,5 años)", "description": "Área principal: formación docente. 54 créditos, nota A (73%)."},
           { "title": "Investigador en prácticas", "description": "Institución anfitriona: Universidade de Aveiro Departamento de Engenharia Mecânica." },
           { "title": "Becario", "description": "" }
         ]
@@ -404,8 +406,8 @@
         "projectsTitle": "Proyectos clave de investigación",
         "featured": {
           "badge": "Software destacado",
-          "description": "Panel de e-bike en tiempo real con integración BLE y MQTT. Una herramienta para monitorización fisiológica en movilidad.",
-          "features": ["Panel en tiempo real", "Integración BLE y MQTT", "Compatible con Android / iOS", "Versión 0.1 (2025)"],
+          "description": "Un sistema completo de e-bike inteligente que desarrollé con MHSi en la Universidad de Aveiro: app para Android e iPhone, candado inteligente 4G/Bluetooth, servidor del candado, Firebase y web de administración.",
+          "features": ["Candado inteligente por Bluetooth: abrir, cerrar y pitar desde el móvil", "Viajes, historial y ahorro de CO₂ en cada viaje", "Encontrar la bici: ubicación 4G en tiempo real, indicaciones y alertas de zona de servicio", "Alarmas push cuando la bici se mueve o el candado es manipulado", "Reportes de problemas con fotos, mensajes y tienda en la app", "Web de administración: mapa en vivo, apertura remota, seguimiento, estadísticas y exportación CSV", "Flutter (Android / iOS), Firebase, servidor Python · Versión 1.1 (2026)"],
           "cta": { "label": "Solicitar demo" }
         }
       },
@@ -462,7 +464,8 @@
         "summary": "Explorer l'intersection du génie mécanique, de l'apprentissage automatique embarqué et de l'informatique affective à l'Université d'Aveiro.",
         "actions": [
           { "label": "Découvrir mon travail" },
-          { "label": "Certificats" }
+          { "label": "Certificats" },
+          { "label": "CV Europass" }
         ]
       },
       "bio": {
@@ -478,7 +481,7 @@
         "items": [
           { "title": "Doctorat en génie mécanique", "description": "Axe: systèmes de mobilité intégrant l'IoT sensible aux émotions." },
           { "title": "Master en informatique", "description": "Classification: 14/20." },
-          { "title": "Licence en informatique", "description": "Domaines principaux: génie logiciel, bases de données, structures de données et conception d'algorithmes." },
+          { "title": "Licence en informatique", "description": "Domaines principaux: génie logiciel, bases de données, structures de données et conception d'algorithmes." }, {"title": "Licence en sciences de l'éducation (B.Ed, 1,5 an)", "description": "Domaine principal : formation des enseignants. 54 crédits, mention A (73 %)."},
           { "title": "Chercheur stagiaire", "description": "Institution d'accueil: Universidade de Aveiro Departamento de Engenharia Mecânica." },
           { "title": "Boursier", "description": "" }
         ]
@@ -534,8 +537,8 @@
         "projectsTitle": "Principaux projets de recherche",
         "featured": {
           "badge": "Logiciel en vedette",
-          "description": "Tableau de bord e-bike en temps réel avec intégration BLE et MQTT. Un outil de suivi physiologique en mobilité.",
-          "features": ["Tableau de bord en temps réel", "Intégration BLE et MQTT", "Compatible Android / iOS", "Version 0.1 (2025)"],
+          "description": "Un système complet de vélo électrique intelligent que j'ai développé avec MHSi à l'Université d'Aveiro : application Android et iPhone, cadenas intelligent 4G/Bluetooth, serveur du cadenas, Firebase et site d'administration.",
+          "features": ["Cadenas intelligent Bluetooth : ouvrir, fermer et faire sonner depuis le téléphone", "Trajets, historique et CO₂ économisé à chaque trajet", "Retrouver le vélo : position 4G en direct, itinéraire et alertes de zone de service", "Alarmes push quand le vélo est déplacé ou le cadenas forcé", "Signalements avec photos, messages et boutique dans l’application", "Site d'administration : carte en direct, ouverture à distance, suivi, statistiques et export CSV", "Flutter (Android / iOS), Firebase, serveur Python · Version 1.1 (2026)"],
           "cta": { "label": "Demander une démonstration" }
         }
       },
@@ -592,7 +595,8 @@
         "summary": "University of Aveiro میں مکینیکل انجینئرنگ، ایمبیڈڈ مشین لرننگ اور افیکٹو کمپیوٹنگ کے امتزاج پر تحقیق۔",
         "actions": [
           { "label": "میرا کام دیکھیں" },
-          { "label": "سرٹیفکیٹس" }
+          { "label": "سرٹیفکیٹس" },
+          { "label": "یوروپاس سی وی" }
         ]
       },
       "bio": {
@@ -608,7 +612,7 @@
         "items": [
           { "title": "مکینیکل انجینئرنگ میں پی ایچ ڈی", "description": "مرکز: emotion-aware IoT-integrated mobility systems." },
           { "title": "ایم ایس سی کمپیوٹر سائنس", "description": "درجہ بندی: 14/20." },
-          { "title": "بی ایس سی کمپیوٹر سائنس", "description": "اہم مضامین: software engineering، database systems، data structures اور algorithm design." },
+          { "title": "بی ایس سی کمپیوٹر سائنس", "description": "اہم مضامین: software engineering، database systems، data structures اور algorithm design." }, {"title": "بیچلر آف ایجوکیشن (B.Ed، ڈیڑھ سال)", "description": "مرکز: Teacher Education۔ 54 credit hours، grade A (73%)۔"},
           { "title": "ریسرچ ٹرینی", "description": "میزبان: Universidade de Aveiro Departamento de Engenharia Mecânica." },
           { "title": "اسکالرشپ ہولڈر", "description": "" }
         ]
@@ -664,8 +668,8 @@
         "projectsTitle": "اہم تحقیقی پروجیکٹس",
         "featured": {
           "badge": "نمایاں سافٹ ویئر",
-          "description": "BLE اور MQTT integration کے ساتھ real-time e-bike dashboard۔ mobility میں physiological monitoring کے لیے ایک tool۔",
-          "features": ["Real-time dashboard", "BLE اور MQTT integration", "Android / iOS compatible", "Version 0.1 (2025)"],
+          "description": "ایک مکمل smart e-bike system جو میں نے University of Aveiro میں MHSi کے ساتھ بنایا: Android اور iPhone کے لیے rider app، 4G/Bluetooth smart lock، lock server، Firebase اور admin website۔",
+          "features": ["Bluetooth smart lock: فون سے unlock، lock اور beep", "Rides، ride history اور ہر سفر میں CO₂ کی بچت", "Find my bike: live 4G location، directions اور service-area alerts", "Bike ہلنے یا lock سے چھیڑ چھاڑ پر push alarm", "تصاویر کے ساتھ problem reports، in-app messages اور shop", "Admin website: live map، remote unlock، tracking، statistics اور CSV export", "Flutter (Android / iOS)، Firebase، Python lock server · Version 1.1 (2026)"],
           "cta": { "label": "ڈیمو کی درخواست" }
         }
       },

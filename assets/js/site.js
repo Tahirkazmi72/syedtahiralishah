@@ -36,7 +36,7 @@ function createLink(item, className) {
   link.href = rawHref;
   link.textContent = item.label || item.title;
   if (className) link.className = className;
-  if (item.external !== false && /^https?:\/\//i.test(rawHref)) {
+  if (item.newTab || (item.external !== false && /^https?:\/\//i.test(rawHref))) {
     link.target = "_blank";
     link.rel = "noopener";
   }

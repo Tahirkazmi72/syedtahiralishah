@@ -28,7 +28,8 @@
     "actions": [
       { "label": "Discover My Work", "href": "#bio", "external": false },
       { "label": "Certificates", "href": "#certificates", "icon": "fas fa-certificate", "external": false },
-      { "label": "Europass CV", "href": "assets/documents/syed-tahir-ali-shah-europass-cv.pdf", "icon": "fas fa-file-pdf", "newTab": true }
+      { "label": "Europass CV", "href": "assets/documents/syed-tahir-ali-shah-europass-cv.pdf", "icon": "fas fa-file-pdf", "newTab": true },
+      { "label": "Ciência Vitae CV", "href": "https://www.cienciavitae.pt/pt/F712-C83E-0EFB", "icon": "fas fa-id-badge", "newTab": true }
     ],
     "images": [
       {
@@ -971,7 +972,7 @@
       },
       {
         "label": "Ciência Vitae",
-        "href": "https://www.cienciavitae.pt/F712-C83E-0EFB",
+        "href": "https://www.cienciavitae.pt/pt/F712-C83E-0EFB",
         "icon": "fas fa-id-badge",
         "color": "#0b5394"
       }

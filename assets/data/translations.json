@@ -203,7 +203,8 @@
         "actions": [
           { "label": "Conhecer o meu trabalho" },
           { "label": "Certificados" },
-          { "label": "CV Europass" }
+          { "label": "CV Europass" },
+          { "label": "CV Ciência Vitae" }
         ]
       },
       "bio": {
@@ -334,7 +335,8 @@
         "actions": [
           { "label": "Conocer mi trabajo" },
           { "label": "Certificados" },
-          { "label": "CV Europass" }
+          { "label": "CV Europass" },
+          { "label": "CV Ciência Vitae" }
         ]
       },
       "bio": {
@@ -465,7 +467,8 @@
         "actions": [
           { "label": "Découvrir mon travail" },
           { "label": "Certificats" },
-          { "label": "CV Europass" }
+          { "label": "CV Europass" },
+          { "label": "CV Ciência Vitae" }
         ]
       },
       "bio": {
@@ -596,7 +599,8 @@
         "actions": [
           { "label": "میرا کام دیکھیں" },
           { "label": "سرٹیفکیٹس" },
-          { "label": "یوروپاس سی وی" }
+          { "label": "یوروپاس سی وی" },
+          { "label": "سائنسیا ویٹے سی وی" }
         ]
       },
       "bio": {
